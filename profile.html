@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Profile of the Ghibli Watchlist creator.">
+  <title>Ghibli Watchlist – Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Ghibli Watchlist</a>
+    <button id="menuBtn" class="icon-btn menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open Menu">☰</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="films.html">Film List</a>
+      <a href="profile.html" aria-current="page">Profile</a>
+      <button id="themeBtn" class="icon-btn" aria-label="Ganti tema gelap/terang">☀️</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--short">
+      <img class="hero-bg" src="images/hero.jpg" alt="" onerror="this.remove()">
+      <div class="hero-inner">
+        <h1>Profile</h1>
+        <p class="meta">Creator of Ghibli Watchlist</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-title">
+      <div class="container profile">
+        <figure class="ph round">
+          <img src="images/profile.jpe" alt="Maulida's profile photo" onerror="this.remove()">
+        </figure>
+        <div>
+          <h2 class="section-title left" id="about-title">Hello, i'm Maul! >⩊< </h2>
+          <p>Just a Studio Ghibli enthusiast keeping track of every magical world and heartwarming story I've watched</p>
+          <ul class="facts">
+            <li>Number of films watched : <strong id="watchedNum">0</strong></li>
+            <li>Fav Films! : <strong>Whisper of the Heart, Only Yesterday, My Neighbor Totoro, The Wind Rises</strong></li>
+            <li>Hobby  : Watching Movies, Listening to Music, Coding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--panel" aria-labelledby="photos-title">
+      <div class="container">
+        <h2 class="section-title" id="photos-title">My Favorite Scenes</h2>
+        <div class="gallery" id="gallery">
+          <figure class="ph"><img src="images/foto1.jpg" alt="Foto 1" onerror="this.remove()"><figcaption>images/foto1.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/foto2.jpg" alt="Foto 2" onerror="this.remove()"><figcaption>images/foto2.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/foto3.jpg" alt="Foto 3" onerror="this.remove()"><figcaption>images/foto3.jpg</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+        <section class="section section--band" aria-labelledby="favs-title">
+      <div class="container">
+        <h2 class="section-title" id="favs-title">Ghibli and Me</h2>
+        <ul class="favs">
+          <li>
+            <h3>The first film I watched</h3>
+            <p>Ponyo was my first Ghibli film, and I watched it with my little sister. She laughed at everything Ponyo did, especially how much she loved ham. Watching it through her eyes made the film feel even warmer, and I still think of that day whenever I see a Ghibli poster.</p>
+          </li>
+          <li>
+            <h3>The character I remember most</h3>
+            <p>Seiji Amasawa from Whisper of the Heart. He never makes a big show of his dream of becoming a violin maker, he just keeps working at it quietly. His determination pushed me to take my own goals seriously, even when I am still at the beginning.</p>
+          </li>
+          <li>
+            <h3>The scene that stays with me</h3>
+            <p>The moment in Princess Mononoke when San, overcome with grief and rage, takes the crystal dagger Ashitaka gave her and stabs him with it. Ashitaka answers with patience and a hug instead of fighting back. It showed me that staying gentle with someone in pain can be a kind of strength. I still think about it long after the film ended.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created by Maulida Nabil Alifah · 2026</p>
+    <p>Film and Characters © Studio Ghibli. This site is for educational purposes only.</p>
+  </footer>
+
+  <dialog id="lightbox">
+    <button id="closeLb" class="icon-btn" aria-label="Close">✕</button>
+    <img id="lbImg" alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

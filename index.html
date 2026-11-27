@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal log of watching all Studio Ghibli films">
+  <title>Ghibli Watchlist – Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Ghibli Watchlist</a>
+    <button id="menuBtn" class="icon-btn menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open Menu">☰</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="films.html">Film List</a>
+      <a href="profile.html">Profile</a>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle dark or light theme">☀️</button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-bg" src="images/hero.jpg" alt="" onerror="this.remove()">
+      <div class="hero-inner">
+        <h1 id="hero-title">Ghibli Watchlist</h1>
+        <p class="meta"><span id="metaCount">20</span> film · 1984–2023 · Personal Watchlist</p>
+        <hr class="divider">
+
+        <div class="hero-info">
+          <figure class="poster ph">
+            <img src="images/poster.jpg" alt="Watchlist cover photo" onerror="this.remove()">
+            <figcaption>Watchlist</figcaption>
+          </figure>
+
+          <div class="hero-copy">
+            <p class="by">Written by Maulida</p>
+            <p>I am watching all Studio Ghibli films from the oldest to the newest. Here I record the ones I've watched, choose the next ones, and save the memorable photos.</p>
+            <div class="pills">
+              <a class="pill" href="films.html">Open Film List</a>
+              <a class="pill" href="profile.html">About Me</a>
+            </div>
+          </div>
+
+          <div class="rating" aria-label="Watching progress">
+            <div class="ring" id="ring" role="img" aria-label="Watching progress"><span id="ringText">0%</span></div>
+            <small>Progress</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 class="section-title" id="featured-title">Featured Films</h2>
+        <div id="featured" class="grid grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section section--panel" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 class="section-title" id="gallery-title">Gallery</h2>
+        <div class="gallery" id="gallery">
+          <figure class="ph"><img src="images/galeri1.jpg" alt="Gallery 1" onerror="this.remove()"><figcaption>images/galeri1.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/galeri2.jpg" alt="Gallery 2" onerror="this.remove()"><figcaption>images/galeri2.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/galeri3.jpg" alt="Gallery 3" onerror="this.remove()"><figcaption>images/galeri3.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/galeri4.jpg" alt="Gallery 4" onerror="this.remove()"><figcaption>images/galeri4.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/galeri5.jpg" alt="Gallery 5" onerror="this.remove()"><figcaption>images/galeri5.jpg</figcaption></figure>
+          <figure class="ph"><img src="images/galeri6.jpg" alt="Gallery 6" onerror="this.remove()"><figcaption>images/galeri6.jpg</figcaption></figure>
+        </div>
+        <p class="hint">Click the photos to enlarge them.</p>
+      </div>
+    </section>
+
+    <section class="section quote" aria-label="Quote">
+      <blockquote>
+        <p>In this world of ours, the sparrow must live like a hawk if he is to fly at all.</p>
+        <footer>Hayao Miyazaki</footer>
+      </blockquote>
+    </section>
+
+    <section class="section section--panel" aria-labelledby="eras-title">
+      <div class="container">
+        <h2 class="section-title" id="eras-title">Journey per Decade</h2>
+        <div id="eras" class="grid grid-5"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="directors-title">
+      <div class="container">
+        <h2 class="section-title" id="directors-title">Based on Director</h2>
+        <div id="directors" class="grid grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section section--panel" aria-labelledby="pick-title">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title left" id="pick-title">What to Watch?</h2>
+          <p>Let the wind choose from films you haven't watched yet.</p>
+          <button id="pickBtn" class="pill pill--solid" type="button">Pick a Film</button>
+          <div id="pickResult" class="pick" aria-live="polite" hidden></div>
+        </div>
+        <div>
+          <h2 class="section-title left" id="recent-title">Recently Watched</h2>
+          <ul id="recent" class="recent" aria-labelledby="recent-title"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" aria-labelledby="why-title">
+      <div class="container">
+        <h2 class="section-title" id="why-title">Why I Love Ghibli</h2>
+        <ol class="steps">
+          <li>
+            <h3>The little details</h3>
+            <p>A bowl of food, a messy room, a character catching their breath. Ghibli lets ordinary moments breathe, and that is why even the quiet scenes feel alive to me.</p>
+          </li>
+          <li>
+            <h3>The music</h3>
+            <p>Some melodies stay in my head for days after a film ends. I often put a Ghibli soundtrack on while studying or coding, and it makes long nights feel lighter.</p>
+          </li>
+          <li>
+            <h3>Hope without pretending</h3>
+            <p>These stories admit that growing up is hard, yet they still end with something to look forward to. That mix of honesty and warmth is what I keep coming back for.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Created by Maulida Nabil Alifah · 2026</p>
+    <p>Film and Characters © Studio Ghibli. This site is for educational purposes only.</p>
+  </footer>
+
+  <dialog id="lightbox">
+    <button id="closeLb" class="icon-btn" aria-label="Close">✕</button>
+    <img id="lbImg" alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

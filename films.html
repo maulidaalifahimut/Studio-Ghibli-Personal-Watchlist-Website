@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="List of Studio Ghibli films that can be searched, filtered, and marked as watched.">
+  <title>Ghibli Watchlist – Film List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Ghibli Watchlist</a>
+    <button id="menuBtn" class="icon-btn menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="films.html" aria-current="page">Film List</a>
+      <a href="profile.html">Profile</a>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle dark or light theme">☀️</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--short">
+      <img class="hero-bg" src="images/hero.jpg" alt="" onerror="this.remove()">
+      <div class="hero-inner">
+        <h1>Film List</h1>
+        <p class="meta">Search, filter, then check off the ones you've watched</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Daftar film">
+      <div class="container">
+        <form class="filters" onsubmit="return false">
+          <label>Search
+            <input id="q" type="search" placeholder="mis. Totoro">
+          </label>
+          <label>Director
+            <select id="dir">
+              <option value="all">All</option>
+              <option>Hayao Miyazaki</option>
+              <option>Isao Takahata</option>
+              <option value="other">Other</option>
+            </select>
+          </label>
+          <label>Status
+            <select id="status">
+              <option value="all">All</option>
+              <option value="watched">Watched</option>
+              <option value="todo">To Watch</option>
+            </select>
+          </label>
+        </form>
+        <p id="count" class="hint" aria-live="polite"></p>
+        <div id="grid" class="grid grid-film"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created by Maulida Nabil Alifah · 2026</p>
+    <p>Film and Characters © Studio Ghibli. This site is for educational purposes only.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
