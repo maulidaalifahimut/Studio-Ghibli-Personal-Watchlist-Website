@@ -28,11 +28,38 @@ A personal web log and watchlist for tracking and exploring **20 Studio Ghibli f
 
 ## Project Structure
 
-```text
-MaulidaNabilAlifah_Final-Project/
-├── index.html       # Main watchlist dashboard & personal highlights
-├── films.html       # Searchable and filterable Studio Ghibli film catalog
-├── profile.html     # Creator bio, watch count, and personal Ghibli notes
-├── style.css        # Theme variables, layout grids, responsive styles, and lightbox
-├── script.js        # Film data, filtering, stats rendering, localStorage, and UI logic
-└── images/          # Hero banner, profile photo, gallery images, and film posters
+    MaulidaNabilAlifah_Final-Project/
+    ├── index.html       # Main watchlist dashboard & personal highlights
+    ├── films.html       # Searchable and filterable Studio Ghibli film catalog
+    ├── profile.html     # Creator bio, watch count, and personal Ghibli notes
+    ├── style.css        # Theme variables, layout grids, responsive styles, and lightbox
+    ├── script.js        # Film data, filtering, stats rendering, localStorage, and UI logic
+    └── images/          # Hero banner, profile photo, gallery images, and film posters
+
+---
+
+## Running Locally
+
+No build step or external dependencies are needed.
+
+1. Clone or download the repository:
+
+       git clone https://github.com/maulidaalifahimut/Studio-Ghibli-Personal-Watchlist-Website.git
+
+2. Open `index.html` in your browser, or run it through a local server such as **VS Code Live Server**.
+
+---
+
+## Built With
+
+- **HTML5** — Semantic structure and native `<dialog>`
+- **CSS3** — Custom properties, CSS Grid & Flexbox, `conic-gradient` progress ring, and media queries
+- **JavaScript (ES6+)** — DOM rendering, array filtering, state persistence with `localStorage`, and event handling
+- **Google Fonts** — *Marcellus* & *Jost*
+
+---
+
+## Credits & Disclaimer
+
+Created by **Maulida Nabil Alifah** · 2026.  
+All Studio Ghibli film titles, characters, and related artwork belong to **© Studio Ghibli**. This project was created for personal and educational purposes.
